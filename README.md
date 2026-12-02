@@ -5,13 +5,13 @@ Personal Hermes Agent skills. Install with Hermes's native skill manager, or add
 ## Install one skill
 
 ```bash
-hermes skills install https://github.com/<owner>/hermes-skills/tree/main/vps-tuneup
+hermes skills install https://github.com/danis123s/hermes-skills/tree/main/vps-tuneup
 ```
 
 ## Add the whole repo as a tap
 
 ```bash
-hermes skills tap add <owner>/hermes-skills
+hermes skills tap add danis123s/hermes-skills
 hermes skills search vps --source tap
 hermes skills install vps-tuneup
 ```
